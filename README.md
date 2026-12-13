@@ -1,4 +1,4 @@
-# Phishing Email Detection & Awareness Report
+# 🎣 Phishing Email Detection & Awareness Report
 
 ![Task](https://img.shields.io/badge/Future%20Interns-Cyber%20Security%20Task%202-blue)
 ![Focus](https://img.shields.io/badge/Focus-Phishing%20Analysis%20%26%20Awareness-informational)
