@@ -1,0 +1,57 @@
+EVIDENCE FILE - EMAIL 2 (fax notification)
+Source: github.com/autinerd/phishing-mail-examples (new-fax-message/example1), used for study only
+Handling: names and domains were already anonymized by the repository author; all links defanged
+(hxxp and [.]); long tracking parameters shortened with "..."; HTML formatting and the encoded
+transfer lines removed. The text below is condensed from the original email.
+------------------------------------------------------------------------
+
+HEADERS (as provided in the sample; most other headers were redacted by the repository author)
+
+From: WirelessReceived WirelessReceived... (repeated gibberish name) <attack@attacker[.]example[.]com>
+Subject: Monday, March 7 2022
+Date: Mon, 7 Mar 2022 17:43:57 +0000
+Message-ID: <CPWP152MB@PROD.OUTLOOK.COM>
+To: Undisclosed recipients:;
+Return-Path: attack@attacker[.]example[.]com
+Content-Language: en-GB
+MIME-Version: 1.0
+
+BODY (text version)
+
+SharePoint
+
+You have a new fax! Click the attachment to view.
+
+Print & Preview Here <hxxps://attacker[.]example[.]com/>
+
+Fax Details
+Date Received: 2022-03-07 08:35:14 CDT
+Type: Attached in pdf
+Number of Pages: 3
+File Size: 18.5MB
+
+Thank you for choosing MetroFax!
+
+Sincerely,
+The MetroFax Team
+
+Tip: Switch to an annual plan and save! Call (888) 322-3121.
+
+Footer links (all point to the real MetroFax site):
+Home <hxxps://www[.]metrofax[.]com/?utm_source=...>
+Features <hxxps://www[.]metrofax[.]com/small-business/features?...>
+Mobile App <hxxps://www[.]metrofax[.]com/support/downloads?...>
+Support <hxxps://www[.]metrofax[.]com/support/overview?...>
+
+Pasted confidentiality notice at the end (NHSmail text):
+"This message may contain confidential information. If you are not the intended recipient please:
+i) inform the sender that you have received the message in error before deleting it; and
+ii) do not disclose, copy or distribute information in this e-mail ..."
+"NHSmail is the secure email, collaboration and directory service available for all NHS staff in England..."
+
+------------------------------------------------------------------------
+OBSERVATIONS
+- The heading says "SharePoint" but the signature says "MetroFax".
+- Only the "Print & Preview Here" link goes to the attacker's domain; the footer links go to the real site.
+- The text says "click the attachment" but there is no attachment, only a link.
+- SPF, DKIM and DMARC could not be checked because the headers were redacted.

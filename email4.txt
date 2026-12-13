@@ -1,0 +1,85 @@
+EVIDENCE FILE - EMAIL 4 (OKX Web3 extension)
+Source: github.com/rf-peixoto/phishing_pot, used for study only
+Handling: links defanged (hxxp and [.]); the username at the start of the subject and the long
+encoded lines (spam-filter data, DKIM signature value, encoded body parts) were removed; the body
+text is condensed from the decoded plain-text part. The full header analysis result is in header_okx.png.
+------------------------------------------------------------------------
+
+KEY HEADER LINES
+
+Received: from sb8b3bcb5.fastvps-server.com (5.188.28.177) by
+ HPEX15.handpay.com.cn (10.148.192.86) with Microsoft SMTP Server (TLS) id
+ 15.0.1497.2; Wed, 8 Jul 2026 15:16:17 +0800
+Received: from HPEX15.handpay.com.cn (hpex15.handpay.com.cn [10.148.192.86])
+ by spam1.handpay.com.cn with ESMTPS id 6687H4tH071982
+ (version=TLSv1.2 cipher=ECDHE-RSA-AES256-SHA384 bits=256 verify=FAIL)
+ for <phishing@pot>; Wed, 8 Jul 2026 15:17:04 +0800 (+08)
+ (envelope-from hpayMonitorPlatform@handpay.com.cn)
+Received: from spam1.handpay.com.cn (180.168.61.82) by
+ BL6PEPF00020E61.mail.protection.outlook.com with Microsoft SMTP Server (TLS1_3);
+ Wed, 8 Jul 2026 07:16:30 +0000
+Authentication-Results: spf=none (sender IP is 180.168.61.82)
+ smtp.mailfrom=handpay.com.cn; dkim=fail (no key for signature)
+ header.d=dev[.]roombird[.]ru; dmarc=none action=none
+ header.from=handpay.com.cn; compauth=pass reason=105
+Received-SPF: None (protection.outlook.com: handpay.com.cn does not designate
+ permitted sender hosts)
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=dev[.]roombird[.]ru; s=mail;
+ h=from:to:subject:date:message-id; b=[signature value removed]
+From: "OKX Extension" <hpayMonitorPlatform@handpay[.]com[.]cn>
+To: phishing@pot
+Subject: [username removed] 4.7/5 Rating: OKX Web3 Extension on Chrome Web Store
+Date: Wed, 08 Jul 2026 07:16:23 +0000
+Message-ID: <1783494983.a846f192f19a8fae@handpay.com.cn>
+List-Unsubscribe: <hxxps://chromewebstore[.]google[.]com/detail/[look-alike name]/...>
+X-Originating-IP: [5.188.28.177]
+X-Sender-IP: 180.168.61.82
+Return-Path: hpayMonitorPlatform@handpay[.]com[.]cn
+X-MS-Exchange-Organization-SCL: 5
+X-Microsoft-Antispam-Mailbox-Delivery: ... RF:JunkEmail (delivered to the junk folder)
+X-DKIM-Results: dkim=fail (0-bit key) (key not found in DNS) header.d=dev[.]roombird[.]ru
+MIME-Version: 1.0
+
+BODY (text version, condensed)
+
+OKX Web3 Extension
+Your Gateway to Web3 in Chrome Browser - Complete Experience
+Reference: OKX-WEB3-EXT-2026
+To Web3 Enthusiasts and Blockchain Lovers
+
+Welcome to the Future of the Internet!
+We present to you OKX Web3 Extension - the advanced extension that transforms your Chrome
+browser into a complete Web3 gateway. With over 10 million users worldwide, OKX has become the
+preferred platform for blockchain enthusiasts and decentralized applications.
+
+Why OKX Web3 Extension? It includes: Integrated Web3 Wallet, Direct Access to dApps,
+Built-in Decentralized Exchange, Multi-Network Support, Advanced Security, Full English Interface.
+
+Install OKX Web3 Extension Now - Free
+[Button link: hxxps://chromewebstore[.]google[.]com/detail/[look-alike name with Cyrillic letters]/...]
+Easy Installation - Fast Performance - Completely Secure - English Interface
+Compliant with Chrome Web Store Policies - 4.7/5 Positive Reviews
+
+How to Use:
+1. Install the extension from Chrome Web Store
+2. Create your new wallet or import an existing one
+3. Start interacting with your favorite dApps
+4. Use the built-in swap to exchange cryptocurrencies
+5. Enjoy a complete Web3 experience in your browser
+
+Exclusive Advantages: support for over 50 blockchain networks, thousands of dApps,
+competitive prices, continuous updates, 24/7 technical support.
+
+OKX Web3 Team - Innovation Leaders in the Web3 and Blockchain World
+(Official website, support address, Twitter and Telegram details listed in the signature)
+
+A Chinese-language confidentiality notice is attached at the very end of the email.
+
+------------------------------------------------------------------------
+OBSERVATIONS
+- SPF none, DKIM fail, DMARC none; the display name says OKX but the address belongs to an unrelated domain.
+- The DKIM signature names a different domain (dev[.]roombird[.]ru) from the sender.
+- The message started from a hosting-provider server (5.188.28.177) and was relayed through the
+  handpay[.]com[.]cn servers.
+- compauth=pass appears even though SPF and DKIM failed: one passing value never makes an email safe.
+- The install and unsubscribe links point to the same look-alike extension address.

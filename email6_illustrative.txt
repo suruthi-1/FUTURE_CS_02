@@ -1,0 +1,38 @@
+Illustrative example (not a real captured email)
+
+EVIDENCE FILE - EMAIL 6
+Written for comparison to show what a Safe email looks like. It uses example.com, a domain reserved for
+examples, so it cannot point to a real company. It has no real headers, so no SPF, DKIM or DMARC
+results are claimed.
+------------------------------------------------------------------------
+
+From: Example Store <orders@example.com>
+To: [recipient name] <[recipient]@example.net>
+Subject: Your order #10482 has shipped
+Date: Mon, 14 Dec 2026 10:15:00 +0530
+
+Hello [recipient name],
+
+Thank you for your order. Your package has shipped and should
+arrive in 3 to 5 working days.
+
+Order number: 10482
+Item: USB cable (1 piece)
+Shipped to: the address saved in your account
+
+You can track this order any time by logging in to your account
+on our website (example.com) and opening "My Orders".
+
+If you did not place this order, please contact us using the
+support details on our website.
+
+Regards,
+Example Store Support
+
+------------------------------------------------------------------------
+Why it is rated Safe
+- The sender address matches the brand domain.
+- It greets the reader by name and refers to an order the reader placed.
+- No urgency, threat, or request for a password, OTP or payment.
+- It tells the reader to log in through the website rather than pushing a link.
+- Normal tone and spelling.

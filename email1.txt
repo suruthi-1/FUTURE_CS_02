@@ -1,0 +1,23 @@
+EVIDENCE FILE - EMAIL 1
+Source: Future Interns Cyber Security Task 2 brief (sample phishing email)
+Handling: link defanged (hxxp and [.]); not a captured email, so no headers are available.
+------------------------------------------------------------------------
+
+Subject: Urgent: Your Account Will Be Locked
+
+Email body:
+
+Dear User,
+
+We noticed suspicious activity on your account.
+To avoid account suspension, please verify your details immediately.
+
+Verify Now: hxxp://secure-account-verify[.]com
+
+Failure to verify within 24 hours will result in permanent account lock.
+
+Regards,
+Security Team
+
+------------------------------------------------------------------------
+Headers: not available

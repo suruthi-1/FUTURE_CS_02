@@ -1,0 +1,67 @@
+EVIDENCE FILE - EMAIL 5 (credit consolidation offer)
+Source: github.com/rf-peixoto/phishing_pot, used for study only
+Handling: links defanged (hxxp and [.]); recipient address and the encoded tracking tokens removed;
+the sender's account name is partly masked; long encoded lines removed; body text condensed from the
+decoded plain-text and HTML parts (French original with an English summary).
+------------------------------------------------------------------------
+
+KEY HEADER LINES
+
+Authentication-Results: spf=pass (sender IP is 74.125.224.72)
+ smtp.mailfrom=uri.edu.br; dkim=pass (signature was verified)
+ header.d=uri-edu-br.20251104.gappssmtp.com; dmarc=pass action=none
+ header.from=uri.edu.br; compauth=pass reason=100
+Received-SPF: Pass (protection.outlook.com: domain of uri.edu.br designates
+ 74.125.224.72 as permitted sender) receiver=protection.outlook.com;
+ client-ip=74.125.224.72; helo=mail-yx1-f72.google.com
+Received: from mail-yx1-f72.google.com (74.125.224.72) by
+ CO1PEPF000075F0.mail.protection.outlook.com with Microsoft SMTP Server (TLS1_3);
+ Tue, 12 May 2026 14:55:01 +0000
+From: "Votre Expert en Consolidation de Credits" <a0XXXXX@uri[.]edu[.]br>
+To: phishing@pot
+Subject: Simplifiez Votre Budget : Regroupez Vos Credits en Un Seul !
+ (English: Simplify your budget: combine your loans into one!)
+Date: Tue, 12 May 2026 14:54:59 +0000
+Message-ID: <autogen-java-...@google.com>
+Return-Path: a0XXXXX@uri[.]edu[.]br
+X-MS-Exchange-Organization-SCL: 1
+X-Microsoft-Antispam-Mailbox-Delivery: ... dest:I; OFR:TrustedSenderList (delivered to the inbox)
+MIME-Version: 1.0
+
+BODY (condensed; French original lines kept where short)
+
+Bonjour,
+
+J'ai trouve un organisme qui est pret a racheter vos credits a un taux tres competitif.
+(English: I found an organization ready to buy back your loans at a very competitive rate.)
+
+Ils ont un partenariat solide avec plusieurs banques, vous avez donc la garantie d'une (ou
+plusieurs) offres tres interessantes.
+(English: They have a solid partnership with several banks, so you are guaranteed one or more
+very interesting offers.)
+
+Il faut 1 min 30 pour remplir la demande, vous recevez immediatement les offres des premieres
+banques, et pouvez choisir la meilleure offre de rachat.
+(English: It takes 1 min 30 to fill in the request; you immediately receive offers from the first
+banks and can choose the best buy-back offer.)
+
+Voir l'offre ici sur le site de notre partenaire >>>
+[Link: hxxps://click[.]daoassist[.]com/t/c/[encoded tracking token removed]]
+
+Cordialement
+
+Sophie Martin,
+Comparerfacile - Finance
+
+Unsubscribe from this offer [hxxps://click[.]daoassist[.]com/t/o/[token removed]]
+Global unsubscribe [hxxps://click[.]daoassist[.]com/t/u/[token removed]]
+
+Hidden tracking pixel (1 x 1, not visible): hxxps://click[.]daoassist[.]com/t/p/[token removed]
+
+------------------------------------------------------------------------
+OBSERVATIONS
+- SPF, DKIM and DMARC all passed: the message really was sent from the account shown.
+- A university account sending a finance offer is out of place; the account may be misused (possible, not proven).
+- The display name, signature name and sending address do not match each other.
+- All links, including both unsubscribe links, go through a tracking domain with an encoded identifier.
+- Unnamed "organization" and "partner banks"; no company details.
