@@ -4,8 +4,7 @@
 ![Focus](https://img.shields.io/badge/Focus-Phishing%20Analysis%20%26%20Awareness-informational)
 ![License](https://img.shields.io/badge/License-MIT-green)
 
-**Author:** Suruthi D
-**Program:** Future Interns, Cyber Security Task 2 (2026)
+
 
 ## Table of contents
 
