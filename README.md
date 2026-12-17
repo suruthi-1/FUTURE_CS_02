@@ -47,13 +47,18 @@ phishing-email-analysis/
 ├── report/
 │   └── Phishing_Detection_Awareness_Report.pdf
 └── evidence/
-    ├── email1.txt
-    ├── email2.txt
-    ├── email3.txt
-    ├── email4.txt
-    ├── email5.txt
-    ├── email6_illustrative.txt
-    └── header_okx.png
+|   ├── email1.txt
+|   ├── email2.txt
+|   ├── email3.txt
+|   ├── email4.txt
+|   ├── email5.txt
+|   ├── email6_illustrative.txt
+|   └── header_okx.png
+└── dashboard/
+    ├── dashboard.py
+    ├── requirements.txt
+    ├── phishing_dashboard_carousel.pdf
+   
 ```
 
 | Path | Contents |
@@ -105,6 +110,15 @@ phishing-email-analysis/
 - For Email 4, a shortened copy of the header was used in the analysis tool. The full original is in the evidence folder.
 - Links and attachments were not opened, so statements about what a destination does are assessments based on the evidence, not confirmed facts.
 - Personal details and tracking tokens were removed from the evidence files.
+
+## Dashboard
+
+A visual summary of the analysis is in the `dashboard/` folder.
+
+- `phishing_dashboard_carousel.pdf`: a 4-page dashboard (ready to share).
+- `dashboard.py`: shows the dashboard in the Command Prompt and in your browser.
+  Only Python is needed: `cd dashboard` then `python dashboard.py`
+- `make_dashboard.py`: creates the PDF again (`pip install -r requirements.txt` first).
 
 ## Credits and disclaimer
 
