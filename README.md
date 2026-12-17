@@ -55,7 +55,7 @@ phishing-email-analysis/
 |   ├── email6_illustrative.txt
 |   └── header_okx.png
 └── dashboard/
-    ├── dashboard.py
+    ├── email_analysis.py
     ├── requirements.txt
     ├── phishing_dashboard_carousel.pdf
    
